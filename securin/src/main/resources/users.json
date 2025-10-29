@@ -1,0 +1,17 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "age": 25
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "age": 30
+  },
+  {
+    "name": "Alex Johnson",
+    "email": "alex.johnson@example.com",
+    "age": 22
+  }
+]

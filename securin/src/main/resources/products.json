@@ -1,0 +1,92 @@
+[
+  {
+    "id": "P1001",
+    "name": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 2499,
+    "rating": 4.3,
+    "in_stock": true,
+    "brand": "SoundMax"
+  },
+  {
+    "id": "P1002",
+    "name": "Gaming Laptop",
+    "category": "Computers",
+    "price": 78999,
+    "rating": 4.6,
+    "in_stock": false,
+    "brand": "Acer"
+  },
+  {
+    "id": "P1003",
+    "name": "Smartphone 5G",
+    "category": "Mobiles",
+    "price": 29999,
+    "rating": 4.5,
+    "in_stock": true,
+    "brand": "OnePlus"
+  },
+  {
+    "id": "P1004",
+    "name": "LED TV 43 Inch",
+    "category": "Electronics",
+    "price": 34999,
+    "rating": 4.1,
+    "in_stock": true,
+    "brand": "Samsung"
+  },
+  {
+    "id": "P1005",
+    "name": "Wireless Mouse",
+    "category": "Accessories",
+    "price": 899,
+    "rating": 4.0,
+    "in_stock": true,
+    "brand": "Logitech"
+  },
+  {
+    "id": "P1006",
+    "name": "Smartwatch Series 7",
+    "category": "Wearables",
+    "price": 15999,
+    "rating": 4.4,
+    "in_stock": false,
+    "brand": "Apple"
+  },
+  {
+    "id": "P1007",
+    "name": "Noise Cancelling Earbuds",
+    "category": "Electronics",
+    "price": 1999,
+    "rating": 4.2,
+    "in_stock": true,
+    "brand": "Boat"
+  },
+  {
+    "id": "P1008",
+    "name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "price": 3499,
+    "rating": 4.7,
+    "in_stock": true,
+    "brand": "Redragon"
+  },
+  {
+    "id": "P1009",
+    "name": "DSLR Camera",
+    "category": "Cameras",
+    "price": 55999,
+    "rating": 4.8,
+    "in_stock": false,
+    "brand": "Canon"
+  },
+  {
+    "id": "P1010",
+    "name": "Portable Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 2999,
+    "rating": 4.5,
+    "in_stock": true,
+    "brand": "JBL"
+  }
+]
